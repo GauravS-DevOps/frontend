@@ -1,0 +1,76 @@
+{
+  "staff": [
+    {
+      "_id": "1",
+      "name": "Amit Kumar",
+      "employeeCode": "ENG-001",
+      "phone": "9876543210",
+      "email": "amit.kumar@example.com",
+      "role": "Field Engineer",
+      "zoneId": "zone-1",
+      "zoneName": "North Zone",
+      "circleName": "Noida Circle",
+      "onlineStatus": "online",
+      "rating": 4.8,
+      "points": 2450,
+      "tasksDoneLifetime": 156,
+      "tasksDoneThisMonth": 12,
+      "lastSeen": "2024-01-20T10:30:00.000Z",
+      "joinedAt": "2023-01-15T00:00:00.000Z",
+      "level": 7,
+      "rank": 3
+    },
+    {
+      "_id": "2",
+      "name": "Priya Singh",
+      "employeeCode": "ENG-002",
+      "phone": "9876543211",
+      "email": "priya.singh@example.com",
+      "role": "Field Engineer",
+      "zoneId": "zone-1",
+      "zoneName": "North Zone",
+      "circleName": "Ghaziabad Circle",
+      "onlineStatus": "on_task",
+      "rating": 4.6,
+      "points": 1890,
+      "tasksDoneLifetime": 98,
+      "tasksDoneThisMonth": 10,
+      "lastSeen": "2024-01-20T09:00:00.000Z",
+      "joinedAt": "2023-03-20T00:00:00.000Z",
+      "level": 5,
+      "rank": 8
+    },
+    {
+      "_id": "3",
+      "name": "Rajesh Sharma",
+      "employeeCode": "ENG-003",
+      "phone": "9876543212",
+      "email": "rajesh.sharma@example.com",
+      "role": "Field Engineer",
+      "zoneId": "zone-2",
+      "zoneName": "South Zone",
+      "circleName": "Agra Circle",
+      "onlineStatus": "offline",
+      "rating": 4.3,
+      "points": 1560,
+      "tasksDoneLifetime": 87,
+      "tasksDoneThisMonth": 8,
+      "lastSeen": "2024-01-18T00:00:00.000Z",
+      "joinedAt": "2023-05-10T00:00:00.000Z",
+      "level": 4,
+      "rank": 12
+    }
+  ],
+  "stats": {
+    "total": 3,
+    "online": 1,
+    "onTask": 1,
+    "offline": 1
+  },
+  "zones": [
+    { "id": "zone-1", "name": "North Zone" },
+    { "id": "zone-2", "name": "South Zone" },
+    { "id": "zone-3", "name": "East Zone" },
+    { "id": "zone-4", "name": "West Zone" }
+  ]
+}

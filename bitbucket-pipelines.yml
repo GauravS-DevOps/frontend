@@ -1,0 +1,45 @@
+image: node:alpine
+
+options:
+  docker: true
+  size: 8x
+pipelines:
+  branches:
+    development:
+      - step:
+          name: Build, Test, and Push Image to Docker
+          script:
+            # Login to Docker
+            - echo ${DOCKERHUB_PASSWORD} | docker login --username "$DOCKERHUB_USERNAME" --password-stdin
+            # Set image name and commit ID
+            - IMAGE_NAME=dam-frontend_${BITBUCKET_BRANCH}
+            # - COMMIT_ID=$(git rev-parse HEAD)
+            # Build Docker image
+            - docker build . --file Dockerfile --tag ${IMAGE_NAME} --build-arg COMMIT_ID=${COMMIT_ID}
+
+            # # Save Docker image as tar
+            # - docker save ${IMAGE_NAME} --output "${IMAGE_NAME}.tar"
+            # # Load Docker image from tar
+            # - docker load --input "${IMAGE_NAME}.tar"
+
+            # Set version and image tag
+            - VERSION="0.1.${BITBUCKET_BUILD_NUMBER}"
+            - IMAGE=${DOCKERHUB_USERNAME}/${IMAGE_NAME}
+            # Tag Docker image
+            - docker tag "${IMAGE_NAME}" "${IMAGE}:${VERSION}"
+            - docker tag "${IMAGE_NAME}" "${IMAGE}:latest"
+            # Push Docker image
+            - docker push "${IMAGE}:${VERSION}"
+            - docker push "${IMAGE}:latest"
+          services:
+            - docker
+          size: 8x
+          caches:
+            - docker
+            - node
+          artifacts:
+            - "*.tar"
+definitions:
+  services:
+    docker:
+      memory: 4096

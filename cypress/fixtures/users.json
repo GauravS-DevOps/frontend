@@ -1,0 +1,66 @@
+{
+  "users": [
+    {
+      "_id": "1",
+      "name": "Amit Kumar",
+      "email": "amit.kumar@example.com",
+      "phone": "9876543210",
+      "role": "field_engineer",
+      "roleLabel": "Field Engineer",
+      "code": "USR-0001",
+      "status": "active",
+      "lastLogin": "2 hours ago",
+      "zoneName": "North Zone",
+      "circleName": "Noida Circle",
+      "createdAt": "2024-01-15T00:00:00.000Z"
+    },
+    {
+      "_id": "2",
+      "name": "Priya Singh",
+      "email": "priya.singh@example.com",
+      "phone": "9876543211",
+      "role": "qa_inspector",
+      "roleLabel": "QA Inspector",
+      "code": "USR-0002",
+      "status": "active",
+      "lastLogin": "1 day ago",
+      "zoneName": "North Zone",
+      "circleName": "Ghaziabad Circle",
+      "createdAt": "2024-02-20T00:00:00.000Z"
+    },
+    {
+      "_id": "3",
+      "name": "Rajesh Sharma",
+      "email": "rajesh.sharma@example.com",
+      "phone": "9876543212",
+      "role": "store_manager",
+      "roleLabel": "Store Manager",
+      "code": "USR-0003",
+      "status": "inactive",
+      "lastLogin": "1 week ago",
+      "zoneName": "South Zone",
+      "circleName": "Agra Circle",
+      "createdAt": "2024-03-10T00:00:00.000Z"
+    },
+    {
+      "_id": "4",
+      "name": "Sunita Verma",
+      "email": "sunita.verma@example.com",
+      "phone": "9876543213",
+      "role": "circle_officer",
+      "roleLabel": "Circle Officer",
+      "code": "USR-0004",
+      "status": "suspended",
+      "lastLogin": null,
+      "zoneName": "East Zone",
+      "circleName": "Varanasi Circle",
+      "createdAt": "2024-01-05T00:00:00.000Z"
+    }
+  ],
+  "stats": {
+    "total": 4,
+    "active": 2,
+    "inactive": 1,
+    "suspended": 1
+  }
+}

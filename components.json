@@ -1,0 +1,226 @@
+{
+  "modules": [
+    {
+      "code": "DASH",
+      "name": "Dashboard",
+      "icon": "LayoutDashboard",
+      "subModules": [
+        { "code": "MAIN", "name": "Main Dashboard", "page": "DashboardPage" },
+        { "code": "CIRCLE", "name": "Circle Office Dashboard", "page": "CircleOfficeDashboardPage" },
+        { "code": "PO", "name": "PO Dashboard", "page": "PODashboardPage" },
+        { "code": "QA", "name": "QA Dashboard", "page": "QADashboardPage" },
+        { "code": "INDENT", "name": "Indent Dashboard", "page": "IndentDashboardPage" },
+        { "code": "EDA", "name": "EDA Dashboard", "page": "EDADashboardPage" }
+      ]
+    },
+    {
+      "code": "ASSET",
+      "name": "Assets",
+      "icon": "Box",
+      "subModules": [
+        { "code": "LIST", "name": "Assets List", "page": "AssetsPage" },
+        { "code": "DETAIL", "name": "Asset Detail", "page": "AssetDetailPage" },
+        { "code": "MAP", "name": "Asset Map", "page": "AssetMapPage" },
+        { "code": "REG", "name": "Register Asset", "page": "RegisterAssetPage" }
+      ]
+    },
+    {
+      "code": "TASK",
+      "name": "Tasks",
+      "icon": "ClipboardList",
+      "subModules": [
+        { "code": "LIST", "name": "Tasks List", "page": "TasksPage" },
+        { "code": "DETAIL", "name": "Task Detail", "page": "TaskDetailPage" },
+        { "code": "CREATE", "name": "Create Task", "page": "CreateTaskPage" },
+        { "code": "EDIT", "name": "Edit Task", "page": "EditTaskPage" },
+        { "code": "CAL", "name": "Task Calendar", "page": "TaskCalendarPage" }
+      ]
+    },
+    {
+      "code": "STAFF",
+      "name": "Staff",
+      "icon": "Users",
+      "subModules": [
+        { "code": "LIST", "name": "Staff List", "page": "StaffPage" },
+        { "code": "DETAIL", "name": "Staff Detail", "page": "StaffDetailPage" },
+        { "code": "PERF", "name": "Staff Performance", "page": "StaffPerformancePage" }
+      ]
+    },
+    {
+      "code": "INDENT",
+      "name": "Indents",
+      "icon": "FileText",
+      "subModules": [
+        { "code": "LIST", "name": "Indents List", "page": "IndentsPage" },
+        { "code": "DETAIL", "name": "Indent Detail", "page": "IndentDetailPage" },
+        { "code": "CREATE", "name": "Create Indent", "page": "CreateIndentPage" }
+      ]
+    },
+    {
+      "code": "INV",
+      "name": "Inventory",
+      "icon": "Package",
+      "subModules": [
+        { "code": "STOCK", "name": "Stock Overview", "page": "StockOverviewPage" },
+        { "code": "CONSUME", "name": "Consumption Log", "page": "ConsumptionLogPage" }
+      ]
+    },
+    {
+      "code": "EDA",
+      "name": "EDA (Testing)",
+      "icon": "FlaskConical",
+      "subModules": [
+        { "code": "DASH", "name": "EDA Dashboard", "page": "EDADashboardPage" },
+        { "code": "EXPECT", "name": "Expected Samples", "page": "EDAExpectedSamplesPage" },
+        { "code": "PEND", "name": "Pending Requests", "page": "EDAPendingRequestsPage" },
+        { "code": "ACTIVE", "name": "Active Tests", "page": "EDAActiveTestsPage" },
+        { "code": "CONDUCT", "name": "Conduct Test", "page": "EDAConductTestPage" },
+        { "code": "HIST", "name": "Test History", "page": "EDATestHistoryPage" },
+        { "code": "SAMPLE", "name": "Sample History", "page": "EDASampleHistoryPage" },
+        { "code": "RESULT", "name": "Results", "page": "EDAResultsPage" },
+        { "code": "REPORT", "name": "Test Reports", "page": "TestReportsPage" }
+      ]
+    },
+    {
+      "code": "GAME",
+      "name": "Gamification",
+      "icon": "Trophy",
+      "subModules": [
+        { "code": "LEADER", "name": "Leaderboard", "page": "LeaderboardPage" },
+        { "code": "BADGE", "name": "Badge Management", "page": "BadgeManagementPage" },
+        { "code": "POINTS", "name": "Points Configuration", "page": "PointsConfigPage" }
+      ]
+    },
+    {
+      "code": "CIRCLE",
+      "name": "Circle Office",
+      "icon": "Building2",
+      "subModules": [
+        { "code": "DASH", "name": "Circle Dashboard", "page": "CircleOfficeDashboardPage" },
+        { "code": "TRANS", "name": "Transformers List", "page": "CircleTransformersPage" },
+        { "code": "MAP", "name": "Transformer Map", "page": "CircleTransformerMapPage" },
+        { "code": "DELIVERY", "name": "Delivery Status Report", "page": "DeliveryStatusReportPage" },
+        { "code": "SUMMARY", "name": "Indent Summary Report", "page": "IndentSummaryReportPage" },
+        { "code": "HEALTH", "name": "Transformer Health Report", "page": "TransformerHealthReportPage" },
+        { "code": "WARRANTY", "name": "Warranty Claims Report", "page": "WarrantyClaimsReportPage" }
+      ]
+    },
+    {
+      "code": "VENDOR",
+      "name": "Vendor Portal",
+      "icon": "Briefcase",
+      "subModules": [
+        { "code": "DASH", "name": "Dashboard", "page": "DashboardPage" },
+        { "code": "PROFILE", "name": "Profile", "page": "VendorProfilePage" },
+        { "code": "BANK", "name": "Bank Details", "page": "VendorBankDetailsPage" },
+        { "code": "CERT", "name": "Certifications", "page": "VendorCertificationsPage" },
+        { "code": "QUALITY", "name": "Quality Tracker", "page": "VendorQualityTrackerPage" },
+        { "code": "DISPATCH", "name": "Dispatch Management", "page": "DispatchPage" },
+        { "code": "FAT", "name": "FAT (Factory Acceptance Test)", "page": "FATPage" },
+        { "code": "REPORT", "name": "Reports", "page": "VendorReportsPage" },
+        { "code": "NOTIF", "name": "Notifications", "page": "VendorNotificationsPage" }
+      ]
+    },
+    {
+      "code": "STORE",
+      "name": "Store Management",
+      "icon": "Warehouse",
+      "subModules": [
+        { "code": "DASH", "name": "Dashboard", "page": "StoreDashboardPage" },
+        { "code": "SHIP-EXP", "name": "Expected Shipments", "page": "ExpectedShipmentsPage" },
+        { "code": "SHIP-HIST", "name": "Shipment History", "page": "ShipmentHistoryPage" },
+        { "code": "GRN-ALL", "name": "All GRNs", "page": "AllGRNsPage" },
+        { "code": "GRN-NEW", "name": "Create GRN", "page": "CreateGRNPage" },
+        { "code": "INV-TRANS", "name": "Transformer Inventory", "page": "TransformerInventoryPage" },
+        { "code": "INV-SPARE", "name": "Spare Parts", "page": "SparePartsPage" },
+        { "code": "POLICY", "name": "Spare Policy", "page": "SparePolicyPage" },
+        { "code": "ASSET-ALL", "name": "Asset Records", "page": "AssetRecordsPage" },
+        { "code": "ASSET-NEW", "name": "Create Asset Record", "page": "CreateAssetRecordPage" },
+        { "code": "ISSUE-PEND", "name": "Pending Issue Requests", "page": "PendingIssueRequestsPage" },
+        { "code": "ISSUE-HIST", "name": "Issuance History", "page": "IssuanceHistoryPage" },
+        { "code": "ADJUST", "name": "Stock Adjustment", "page": "StockAdjustmentPage" },
+        { "code": "SCAN-QR", "name": "Scan QR Code", "page": "ScanQRCodePage" },
+        { "code": "SCAN-BLE", "name": "Scan BLE Tag", "page": "ScanBLETagPage" },
+        { "code": "SCAN-HIST", "name": "Scan History", "page": "ScanHistoryPage" },
+        { "code": "NOTIF", "name": "Notifications", "page": "StoreNotificationsPage" }
+      ]
+    },
+    {
+      "code": "PROC",
+      "name": "Procurement",
+      "icon": "ShoppingCart",
+      "subModules": [
+        { "code": "ONBOARD", "name": "Onboarding", "page": "ProcurementOnboardingPage" },
+        { "code": "MFG", "name": "Manufacturing Progress", "page": "ManufacturingProgressPage" }
+      ]
+    },
+    {
+      "code": "ADMIN",
+      "name": "Administration",
+      "icon": "Settings",
+      "subModules": [
+        { "code": "USERS", "name": "Users Management", "page": "SuperAdminUsersPage" },
+        { "code": "USER-DTL", "name": "User Detail", "page": "SuperAdminUserDetailPage" },
+        { "code": "ROLES", "name": "Role Permission Matrix", "page": "RolePermissionMatrixPage" },
+        { "code": "SETTINGS", "name": "System Settings", "page": "SystemSettingsPage" },
+        { "code": "MASTER", "name": "Master Data Config", "page": "MasterDataConfigPage" },
+        { "code": "API", "name": "API Routes", "page": "APIRoutesPage" },
+        { "code": "PERF", "name": "Performance & Security", "page": "PerformanceSecurityPage" }
+      ]
+    },
+    {
+      
+      "code": "ORG",
+      "name": "Organization",
+      "icon": "Network",
+      "subModules": [
+        { "code": "MANAGE", "name": "Organization Management", "page": "OrganizationManagementPage" },
+        { "code": "HIER", "name": "Hierarchy Mapping", "page": "HierarchyMappingPage" },
+        { "code": "POWER", "name": "Power Hierarchy", "page": "PowerHierarchyPage" }
+      ]
+    },
+    {
+      "code": "REPORT",
+      "name": "Reports",
+      "icon": "FileBarChart",
+      "subModules": [
+        { "code": "ASSET", "name": "Asset Health Report", "page": "AssetHealthReportPage" },
+        { "code": "MAINT", "name": "Maintenance Summary Report", "page": "MaintenanceSummaryReportPage" },
+        { "code": "SPARE", "name": "Spare Parts Consumption Report", "page": "SparePartsConsumptionReportPage" },
+        { "code": "STAFF", "name": "Staff Productivity Report", "page": "StaffProductivityReportPage" },
+        { "code": "WARRANTY", "name": "Warranty Expiry Report", "page": "WarrantyExpiryReportPage" }
+      ]
+    },
+    {
+      "code": "NOTIF",
+      "name": "Notifications",
+      "icon": "Bell",
+      "subModules": [
+        { "code": "ALL", "name": "All Notifications", "page": "NotificationsPage" }
+      ]
+    },
+    {
+      "code": "SHARED",
+      "name": "Shared Components",
+      "icon": "Component",
+      "subModules": [
+        { "code": "UI", "name": "UI Components", "path": "components/ui" },
+        { "code": "LAYOUT", "name": "Layout Components", "path": "components/layouts" },
+        { "code": "COMMON", "name": "Common Components", "path": "components/shared" },
+        { "code": "TABLE", "name": "Data Table", "path": "components/shared/DataTable" }
+      ]
+    },
+    {
+      "code": "CORE",
+      "name": "Core",
+      "icon": "Code",
+      "subModules": [
+        { "code": "TYPES", "name": "Type Definitions", "path": "types" },
+        { "code": "UTILS", "name": "Utilities", "path": "utils" },
+        { "code": "LIB", "name": "Libraries", "path": "lib" },
+        { "code": "MOCK", "name": "Mock Data", "path": "mocks" },
+        { "code": "CONFIG", "name": "Configuration", "path": "config" }
+      ]
+    }
+  ]
+}
